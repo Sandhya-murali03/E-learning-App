@@ -1,0 +1,147 @@
+/* General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: rgba(0,0,0,0.6);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 2rem;
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+header nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+header nav a:hover {
+    background: white;
+    color: #1e3c72;
+}
+
+/* Course Section */
+.course-section {
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+}
+
+.course-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+/* Course Cards */
+.course-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.course-card {
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 20px;
+    width: 280px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.course-card h3 {
+    margin-top: 15px;
+    font-size: 1.5rem;
+}
+
+.course-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Course Images (Placeholder Gradients) */
+.course-image {
+    height: 150px;
+    border-radius: 15px;
+    background: #fff;
+    margin-bottom: 15px;
+}
+
+.course-image.htmlcss { background: linear-gradient(45deg, #f46b45, #eea849); }
+.course-image.js { background: linear-gradient(45deg, #f7b733, #fc4a1a); }
+.course-image.python { background: linear-gradient(45deg, #43cea2, #185a9d); }
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 15px;
+    background: linear-gradient(45deg, #ff512f, #dd2476);
+    color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    margin-top: 50px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .course-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
